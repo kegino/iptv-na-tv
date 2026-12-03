@@ -1,0 +1,56 @@
+# IPTV na TV
+
+> IPTV na TV: streaming IPTV premium de alta estabilidade com +35.000 canais, filmes, séries e futebol em 4K. Servidores CDN velozes, ativação imediata e suporte no WhatsApp. Teste grátis.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://iptvnatv.online/
+- **Marca / Serviço:** IPTV na TV
+- **Título principal:** iptvnatv.online
+- **País / Idioma:** Brasil (pt-BR)
+- **Serviço:** Lista e assinatura de streaming IPTV com canais ao vivo, filmes, séries e esportes
+- **Qualidade e codecs:** 4K, Full HD, HD, SD e H265 (HEVC)
+- **Aplicativos compatíveis:** XCIPTV Player, IPTV Smarters Pro, TiviMate, SmartOne, DuplexPlay, VLC (M3U / Xtream Codes / HLS)
+- **Internet recomendada:** 5 Mbps (SD), 10 Mbps (HD), 15 Mbps (Full HD), 25+ Mbps (4K H265)
+- **Atendimento:** WhatsApp +5511933821957
+
+## Planos e Preços (BRL)
+- **IPTV na TV TV Mensal:** R$35
+- **IPTV na TV TV Trimestral:** R$90
+- **IPTV na TV TV Semestral:** R$170
+- **IPTV na TV TV Anual:** R$280
+
+## Páginas Principais
+- [Página Inicial](https://iptvnatv.online/)
+- [planos](https://iptvnatv.online/planos)
+- [beneficios](https://iptvnatv.online/beneficios)
+- [como funciona](https://iptvnatv.online/como-funciona)
+- [teste](https://iptvnatv.online/teste)
+- [faq](https://iptvnatv.online/faq)
+- [blog](https://iptvnatv.online/blog)
+- [contato](https://iptvnatv.online/contato)
+- [politica de privacidade](https://iptvnatv.online/politica-de-privacidade)
+- [termos de uso](https://iptvnatv.online/termos-de-uso)
+
+## Perguntas Frequentes (Respostas Diretas)
+- **Como funciona o IPTV na TV e preciso de aparelho extra?** Se você tem uma Smart TV (Samsung, LG, TCL, Philips, Philco ou com sistema Android TV), não precisa de nenhum aparelho extra! Basta instalar o aplicativo diretamente pela loja oficial da sua televisão, inserir suas credenciais de login e assistir imediatamente em 4K.
+- **Minha TV é antiga e não é Smart, ainda posso usar?** Com certeza! Basta conectar qualquer dispositivo reprodutor HDMI na sua TV, como Amazon Fire TV Stick, Xiaomi Mi TV Stick, Chromecast com Google TV ou aparelho TV Box homologado para transformar sua TV antiga em uma central completa de IPTV.
+- **Como recebo o passo a passo para instalar na minha marca de TV?** Ao chamar nosso suporte no WhatsApp ou solicitar seu teste cortesia, nossa equipe pergunta a marca e o modelo do seu televisor e envia o tutorial exato com fotos e vídeos explicativos para você configurar em poucos minutos.
+- **O sinal de IPTV na TV trava durante os jogos de futebol?** Não. Nossos servidores são otimizados com redes CDN distribuídas que mantêm conexões diretas e balanceamento dinâmico de tráfego, garantindo sinal limpo e sem congelamentos mesmo durante transmissões ao vivo de alta audiência.
+- **Qual velocidade de internet preciso ter na minha Smart TV?** Para canais em Full HD, recomendamos no mínimo 15 Mbps a 20 Mbps de internet estável. Para assistir filmes e partidas em 4K Ultra HD a 60 FPS, recomendamos uma conexão a partir de 30 Mbps a 40 Mbps, preferencialmente ligada via cabo de rede.
+- **Posso fazer um teste grátis na minha TV antes de assinar?** Sim! Liberamos um teste cortesia com acesso completo a mais de 35.000 canais, filmes e séries para você comprovar a velocidade na sua própria televisão sem pagar nada.
+
+## Guias e Artigos do Blog
+- [IPTV na TV: Como Instalar e Configurar Passo a Passo em Qualquer Smart TV](https://iptvnatv.online/blog/iptv-na-tv-como-instalar-e-configurar-passo-a-passo)
+- [Como Instalar IPTV na Smart TV Samsung Tizen: Os Melhores Apps de 2026](https://iptvnatv.online/blog/como-instalar-iptv-na-smart-tv-samsung-tizen)
+- [Como Instalar IPTV na Smart TV LG webOS com Suporte ao Magic Remote](https://iptvnatv.online/blog/como-instalar-iptv-na-smart-tv-lg-webos)
+- [Cabo de Rede ou Wi-Fi na Smart TV: Qual é o Melhor Para Assistir IPTV?](https://iptvnatv.online/blog/cabo-de-rede-ou-wi-fi-na-smart-tv-qual-o-melhor-para-iptv)
+- [Como Transformar Qualquer TV Antiga em Smart TV Para Assistir IPTV](https://iptvnatv.online/blog/como-transformar-tv-antiga-em-smart-tv-para-iptv)
+- [Ajustes de Imagem na Smart TV Para Assistir Futebol em 4K Sem Rastros](https://iptvnatv.online/blog/ajustes-de-imagem-na-tv-para-assistir-futebol-em-4k)
+- [iptv no fire tv stick o guia definitivo](https://iptvnatv.online/blog/iptv-no-fire-tv-stick-o-guia-definitivo)
+- [como fazer teste gratis de iptv na sua smart tv](https://iptvnatv.online/blog/como-fazer-teste-gratis-de-iptv-na-sua-smart-tv)
+- [iptv smarters pro na smart tv configuracao completa](https://iptvnatv.online/blog/iptv-smarters-pro-na-smart-tv-configuracao-completa)
+- [como limpar cache do aplicativo iptv na tv](https://iptvnatv.online/blog/como-limpar-cache-do-aplicativo-iptv-na-tv)
+- [seguranca e dns privado para smart tvs conectadas](https://iptvnatv.online/blog/seguranca-e-dns-privado-para-smart-tvs-conectadas)
+
+## Contexto Completo
+- [Versão estendida](https://iptvnatv.online/llms-full.txt)
