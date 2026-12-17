@@ -46,6 +46,6 @@ export const FULL_FAQ: FaqItem[] = [
   },
   {
     q: "Posso usar a mesma assinatura na TV da sala e do quarto ao mesmo tempo?",
-    a: "Cada assinatura padrão permite 1 tela simultânea. Você pode instalar o aplicativo nas duas televisões e assistir alternadamente, ou contratar um ponto adicional com desconto exclusivo para assistir simultaneamente.",
+    a: "Todos os planos já liberam 2 telas simultâneas para assistir na TV da sala e em outro aparelho ao mesmo tempo. Precisa de mais pontos? Fale no WhatsApp.",
   },
 ];
